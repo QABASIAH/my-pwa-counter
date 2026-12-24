@@ -1,16 +1,150 @@
-*{box-sizing:border-box}body{margin:0;min-height:100vh;background:linear-gradient(150deg,#fff,#edf5ff 75%,#e5f1ff);font-family:Tahoma,Arial,sans-serif;color:#092d60}
-.app{width:min(100%,520px);min-height:100vh;margin:auto;padding:12px 20px 20px;display:flex;flex-direction:column;gap:14px}
-header{text-align:center;height:150px;display:flex;align-items:center;justify-content:center}
-.logo{width:230px;height:138px;object-fit:contain;mix-blend-mode:multiply}
-h1{text-align:center;font-size:25px;margin:0 0 2px;color:#092d60}
-.display{border:3px solid #378ce0;border-radius:26px;background:linear-gradient(145deg,#fff,#dceaff);box-shadow:0 5px 15px #8bb9e477,inset 0 0 0 3px #fff;padding:18px 12px 13px}
-#count{text-align:center;font-size:clamp(78px,20vw,112px);font-weight:bold;line-height:1.15;color:#082b5b}
-.status{display:flex;justify-content:center;align-items:center;gap:13px;font-size:17px;color:#123e76}.status i{height:24px;width:2px;background:#1e65b3}
-button{font-family:inherit;border-radius:19px;min-height:57px;font-size:17px;font-weight:bold;box-shadow:0 4px 9px #8aaed366;cursor:pointer}
-.start{background:linear-gradient(#24d51d,#00a91c);border:3px solid #76f36b;color:white;min-height:72px;font-size:21px;text-shadow:0 1px 2px #237b21}
-.buttons{display:grid;grid-template-columns:1fr 1fr;gap:12px}.buttons button{background:linear-gradient(#fff,#e3efff);border:2px solid #6aa5df;color:#123c70}
-.sensitivity{border:2px solid #d5e7fb;border-radius:20px;padding:15px;background:#f8fbff;text-align:center;font-size:16px}
-.range{display:flex;align-items:center;gap:10px;margin-top:12px;color:#174e8a}.range input{flex:1;accent-color:#0875d7;min-width:0}
-footer{margin-top:auto;border-top:1px solid #9dbfe4;padding:15px 2px 3px;text-align:center;direction:ltr;font-size:15px;color:#174e8a}
-footer a{color:#174e8a;text-decoration:none;font-weight:bold}footer span{font-size:21px;margin-right:6px}
-@media(max-height:700px){header{height:105px}.logo{height:100px;width:190px}.app{gap:10px;padding-top:8px}.display{padding:10px}#count{font-size:72px}}
+*{box-sizing:border-box}
+
+body{
+ margin:0;
+ min-height:100vh;
+ background:linear-gradient(150deg,#fff,#edf5ff 75%,#e5f1ff);
+ font-family:Tahoma,Arial,sans-serif;
+ color:#092d60
+}
+
+.app{
+ width:min(100%,520px);
+ min-height:100vh;
+ margin:auto;
+ padding:12px 20px 20px;
+ display:flex;
+ flex-direction:column;
+ gap:14px
+}
+
+header{
+ text-align:center;
+ height:150px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ background:transparent;
+ border:0;
+ box-shadow:none
+}
+
+.logo{
+ display:block;
+ width:230px;
+ height:138px;
+ max-width:100%;
+ object-fit:contain;
+ object-position:center;
+ border:0;
+ outline:0;
+ border-radius:0;
+ background:transparent;
+ box-shadow:none;
+ mix-blend-mode:normal
+}
+
+h1{
+ text-align:center;
+ font-size:25px;
+ margin:0 0 2px;
+ color:#092d60
+}
+
+.display{
+ border:3px solid #378ce0;
+ border-radius:26px;
+ background:linear-gradient(145deg,#fff,#dceaff);
+ box-shadow:0 5px 15px #8bb9e477,inset 0 0 0 3px #fff;
+ padding:18px 12px 13px
+}
+
+#count{
+ text-align:center;
+ font-size:clamp(78px,20vw,112px);
+ font-weight:bold;
+ line-height:1.15;
+ color:#082b5b
+}
+
+.status{
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ gap:13px;
+ font-size:17px;
+ color:#123e76
+}
+
+.status i{
+ height:24px;
+ width:2px;
+ background:#1e65b3
+}
+
+button{
+ font-family:inherit;
+ border-radius:19px;
+ min-height:57px;
+ font-size:17px;
+ font-weight:bold;
+ box-shadow:0 4px 9px #8aaed366;
+ cursor:pointer
+}
+
+.start{
+ background:linear-gradient(#24d51d,#00a91c);
+ border:3px solid #76f36b;
+ color:white;
+ min-height:72px;
+ font-size:21px;
+ text-shadow:0 1px 2px #237b21
+}
+
+.buttons{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:12px
+}
+
+.buttons button{
+ background:linear-gradient(#fff,#e3efff);
+ border:2px solid #6aa5df;
+ color:#123c70
+}
+
+.sensitivity{
+ border:2px solid #d5e7fb;
+ border-radius:20px;
+ padding:15px;
+ background:#f8fbff;
+ text-align:center;
+ font-size:16px
+}
+
+.range{
+ display:flex;
+ align-items:center;
+ gap:10px;
+ margin-top:12px;
+ color:#174e8a
+}
+
+.range input{
+ flex:1;
+ accent-color:#0875d7;
+ min-width:0
+}
+
+footer{
+ margin-top:auto;
+ border-top:1px solid #9dbfe4;
+ padding:15px 2px 3px;
+ text-align:center;
+ direction:ltr;
+ font-size:15px;
+ color:#174e8a
+}
+
+footer a{
+ color:#174e
